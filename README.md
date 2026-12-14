@@ -100,4 +100,11 @@ In the template below, reviewing criteria are ranked:
      - [ ] [L1] The repository contains a file named `pyproject.toml` that respects [the "standard" format](https://peps.python.org/pep-0621/)
 
      - [ ] [L1] The package can be installed by `pip`
+
+   * [ ] Compiled code (FORTRAN, C, C++, etc.):
+
+     - [ ] [L1] The documentation contains instructions on how to compile the code.
+
+     - [ ] [L1] The repository contains the corresponding `Makefile` or a `cmake` file or other appropriate compilation facility.
+
 ```
